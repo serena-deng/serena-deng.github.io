@@ -48,3 +48,18 @@
 .community-venture,.repair-venture{grid-column:2}.repair-venture{margin-top:64px;padding-top:40px;border-top:1px solid #ccc}.community-manifesto{color:#795ba8;font-size:18px}.community-venture .venture-features{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.community-venture,.repair-venture{grid-column:1/-1}.community-venture .venture-features{grid-template-columns:1fr}}
 
 .venture-content .venture-features .event-photos{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0;border:0;margin:14px 0 0}.event-photos a{display:block;overflow:hidden;border-radius:5px}.event-photos a:first-child{grid-column:1/-1}.event-photos a:last-child:nth-child(2){grid-column:1/-1}.event-photos img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.event-photos a:focus-visible{outline:3px solid #7754a5}
+
+/* Keep project rows in document flow as photos and translations change height. */
+#venture{align-items:start;row-gap:32px}
+.project-list{min-width:0;display:flex;flex-direction:column;gap:clamp(34px,5vw,72px)}
+.project-list>.repair-venture,.project-archive{margin:0;padding-top:clamp(22px,3vw,40px);border-top:1px solid var(--line)}
+.project-list .venture-content h3{margin-bottom:12px}
+.project-list .eyebrow{margin-bottom:12px}
+.project-archive h3{margin:0 0 12px;font-weight:600;font-family:inherit;font-size:.86rem;letter-spacing:.08em}
+.project-archive p{margin:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;font-size:1rem}
+.project-archive time,.project-archive small{font-size:.86rem;color:#625f64}
+.project-archive small{display:block;margin-top:3px}
+#works .work-card{grid-column:auto;min-height:0;padding-block:24px}
+#works .work-card h3{margin:12px 0 6px;font-size:clamp(23px,2.1vw,32px)}
+#works .work-card p{margin:0 0 12px}
+#works .work-card .save-work{margin-top:8px}
