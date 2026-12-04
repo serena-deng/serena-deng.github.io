@@ -46,3 +46,5 @@
 .work-card.storyboard{grid-column:1/-1;min-height:230px}.work-card.storyboard p{max-width:760px}
 
 .community-venture,.repair-venture{grid-column:2}.repair-venture{margin-top:64px;padding-top:40px;border-top:1px solid #ccc}.community-manifesto{color:#795ba8;font-size:18px}.community-venture .venture-features{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:760px){.community-venture,.repair-venture{grid-column:1/-1}.community-venture .venture-features{grid-template-columns:1fr}}
+
+.venture-content .venture-features .event-photos{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0;border:0;margin:14px 0 0}.event-photos a{display:block;overflow:hidden;border-radius:5px}.event-photos a:first-child{grid-column:1/-1}.event-photos a:last-child:nth-child(2){grid-column:1/-1}.event-photos img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.event-photos a:focus-visible{outline:3px solid #7754a5}
