@@ -63,3 +63,5 @@
 #works .work-card h3{margin:12px 0 6px;font-size:clamp(23px,2.1vw,32px)}
 #works .work-card p{margin:0 0 12px}
 #works .work-card .save-work{margin-top:8px}
+
+.job-details{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:15px}.job-details li{display:grid;gap:3px}.job-details strong{font-size:14px;font-weight:600;color:#43374e}.job-details span{font-size:15px;color:#666;line-height:1.85}
